@@ -1,0 +1,15 @@
+{
+  "name": "daw-mcps",
+  "version": "0.1.0",
+  "description": "DAW control over MCP (template: point at your installed server)",
+  "mcpServers": {
+    "roadmap-daw": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/daw-mcps/templates/server-template.py",
+        "--daw",
+        "__DAW__"
+      ]
+    }
+  }
+}

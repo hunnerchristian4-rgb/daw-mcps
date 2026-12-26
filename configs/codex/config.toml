@@ -1,0 +1,20 @@
+# Codex MCP servers — merge into ~/.codex/config.toml
+# Delete entries for DAWs you do not use. Edit /ABSOLUTE/PATH/TO/...
+# placeholders for upstream servers (see docs/ATTRIBUTION.md).
+# "roadmap-daw" is this repo's stub: wiring proof, no DAW control.
+
+[mcp_servers.logic]
+command = "uv"
+args = ["run", "--directory", "/ABSOLUTE/PATH/TO/logic-pro-mcp", "logic-pro-mcp"]
+
+[mcp_servers.garageband]
+command = "python3"
+args = ["/ABSOLUTE/PATH/TO/garageband-llm-bridge/garageband_mcp.py"]
+
+[mcp_servers.bandlab]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/bandlab-mcp/dist/index.js"]
+
+[mcp_servers.roadmap-daw]
+command = "python3"
+args = ["/ABSOLUTE/PATH/TO/daw-mcps/templates/server-template.py", "--daw", "__DAW__"]

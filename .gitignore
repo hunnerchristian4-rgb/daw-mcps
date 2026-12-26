@@ -1,0 +1,24 @@
+# Secrets — never commit these
+.env
+.env.*
+!.env.example
+*.token
+.bridge-token
+credentials*
+*secret*
+
+# Generated configs contain your local absolute paths
+generated/
+
+# Python / Node build artifacts
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+*.egg-info/
+
+# OS / editor noise
+.DS_Store
+*.bak
+*~
